@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0299/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0299/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘百福相經
+  identifiers:
+    krp: KR6i0299
+    cbeta: T16n0661
+    cbeta_old_id: T16n0661
+    authorityid: CA0000148
+    json_key: T0661
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0661.xml
+    old_id: T16n0661
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0299_000-T.yaml, hash: 'sha256:4a66a501a440f04bdb83b50f45995783d331087fb7c478c2cbcef86fd3118c6b'}
+  - {seq: 1, filename: KR6i0299_001-T.yaml, hash: 'sha256:5f5657d022052130309ab20f7b8f390c43cb6bc97ff8d077545f9236b0bacdab'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0299_000-T.markers.yaml, hash: 'sha256:afd38497e7c264eebbd1a7bc62bfaad88deaaea1e1a9bfa9e674e2ac9d04f826'}
+  - {seq: 1, role: markers, filename: assets/KR6i0299_001-T.markers.yaml, hash: 'sha256:7cbde2f4b1ab5c8a9982ca12d27764b263d2e1b9e3bfdf5cac78b177003ce1ef'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0299_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2936
+  label: 大乘百福相經
+  type: juan
+  level: 1
+hash: sha256:80061011a4bfd19bb59d583797d57aa5224770d617711b2361e7a56b89c9a115
