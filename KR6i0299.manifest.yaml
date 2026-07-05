@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0299_000.yaml, hash: 'sha256:4a66a501a440f04bdb83b50f45995783d331087fb7c478c2cbcef86fd3118c6b'}
-  - {seq: 1, filename: KR6i0299_001.yaml, hash: 'sha256:160f9735342b3ce23a5aa06ad4a3472c54e4ec26b0902f7453d25af541800cde'}
+  - {seq: 1, filename: KR6i0299_001.yaml, hash: 'sha256:5f5657d022052130309ab20f7b8f390c43cb6bc97ff8d077545f9236b0bacdab'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0299_001.markers.yaml, hash: 'sha256:910fb428113d35e4241904ffd20a812f8fe8ee3809091c53374f817525d3d8ae'}
+  - {seq: 0, role: markers, filename: assets/KR6i0299_000.markers.yaml, hash: 'sha256:839e08cc1ac5530c10523ed2dde34ee07d73e2b717497694d14da7f9a75f8fd6'}
+  - {seq: 1, role: markers, filename: assets/KR6i0299_001.markers.yaml, hash: 'sha256:0250bbe588056ea98a098c97d5cb348a4d5c2dac9b14e5206494da6337bd28e0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 大乘百福相經
   type: juan
   level: 1
-hash: sha256:21015ba9c1c82d50131c67e34fdff3c0175dc9be9de1113f000daa3cae36a98a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f652a440d0967c5ad32e157aafbd264763482e2a2d0160b112c28e56a19371e0
