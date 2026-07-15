@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0299/v1
 canonical_location: https://kanripo.org/bkk/KR6i0299/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大乘百福相經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0299_000.yaml, hash: 'sha256:4a66a501a440f04bdb83b50f45995783d331087fb7c478c2cbcef86fd3118c6b'}
-  - {seq: 1, filename: KR6i0299_001.yaml, hash: 'sha256:5f5657d022052130309ab20f7b8f390c43cb6bc97ff8d077545f9236b0bacdab'}
+  - {seq: 1, filename: KR6i0299_001.yaml, hash: 'sha256:5b14f6324eeb50227c915720e0512cfd812b9c8eaed74c21232a110bf45d513e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0299_000.markers.yaml, hash: 'sha256:839e08cc1ac5530c10523ed2dde34ee07d73e2b717497694d14da7f9a75f8fd6'}
-  - {seq: 1, role: markers, filename: assets/KR6i0299_001.markers.yaml, hash: 'sha256:0250bbe588056ea98a098c97d5cb348a4d5c2dac9b14e5206494da6337bd28e0'}
+  - {seq: 1, role: markers, filename: assets/KR6i0299_001.markers.yaml, hash: 'sha256:ec122a9b50955706efd00ffc93dd8926551e15ef04b97952ee4bddceedcfac6f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 大乘百福相經
   type: juan
   level: 1
-hash: sha256:f652a440d0967c5ad32e157aafbd264763482e2a2d0160b112c28e56a19371e0
+hash: sha256:3673e9661201e75f4316b55200bc04eb7f35f4fd54d2f58de0245a30d5ddcdc2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
